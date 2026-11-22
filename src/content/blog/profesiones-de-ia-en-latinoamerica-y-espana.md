@@ -3,6 +3,7 @@ title: "Profesiones de IA en Latinoamérica y España en 2026: qué perfiles exi
 description: "Científico de datos, ingeniero de ML, MLOps, IA generativa, gobernanza y producto: qué hace cada perfil de IA en México, Colombia, Argentina, Chile, Perú y España, y cómo empezar."
 category: "Carrera"
 date: 2026-10-14
+translation: "profissoes-de-ia-no-brasil"
 readingTime: "8 min"
 image: "./images/profesiones-de-ia-en-latinoamerica-y-espana.webp"
 imageAlt: "Profesional pensativo frente a un portátil con ChatGPT en pantalla en una oficina moderna con colegas al fondo"

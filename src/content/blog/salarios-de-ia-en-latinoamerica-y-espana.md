@@ -3,6 +3,7 @@ title: "Salarios de IA en Latinoamérica y España en 2026: cuánto gana un cien
 description: "Rangos de sueldo de perfiles de IA y datos en México, Colombia, Argentina, Chile, Perú y España en 2026, con fuente y moneda, y qué hace subir o bajar la cifra."
 category: "Carrera"
 date: 2026-10-14
+translation: "salarios-de-ia-no-brasil"
 readingTime: "9 min"
 image: "./images/salarios-de-ia-en-latinoamerica-y-espana.webp"
 imageAlt: "Profesional latinoamericana pensativa frente a un portátil, con un cuaderno, una calculadora y un vaso de agua sobre el escritorio de una oficina moderna"
