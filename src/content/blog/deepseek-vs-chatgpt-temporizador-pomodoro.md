@@ -3,7 +3,7 @@ title: "Le dimos el mismo prompt de Pomodoro a DeepSeek y a ChatGPT (gratis). Es
 description: "El mismo prompt, palabra por palabra, los dos niveles gratuitos, cero ediciones después. Probamos a mano los dos temporizadores Pomodoro (pausar, reanudar, cambiar de pestaña) y encontramos diferencias reales en el manejo del retraso de tiempo, la accesibilidad y el alcance."
 category: "Estudios de caso"
 date: 2026-09-14
-updated: 2026-10-12
+updated: 2026-11-26T22:06:00-03:00
 translation: "deepseek-vs-chatgpt-timer-pomodoro"
 readingTime: "6 min"
 image: "./images/deepseek-vs-chatgpt-timer-pomodoro.webp"
@@ -38,6 +38,8 @@ Give me the complete code in one HTML file, nothing else.</code></pre>
 
 <iframe src="/demos/pomodoro-chatgpt.html" title="Temporizador Pomodoro de ChatGPT, en vivo e interactivo" loading="lazy" style="width:100%;max-width:100%;height:560px;border:1px solid var(--line);border-radius:12px;background:#f5f5f5;"></iframe>
 
+[Abrir el temporizador de ChatGPT en su propia página](/demos/pomodoro-chatgpt.html).
+
 ChatGPT construyó exactamente lo que el prompt describía y se detuvo ahí. Un único `setInterval` cuenta el tiempo hacia atrás una vez por segundo, `Pause` lo interrumpe, `Start` crea uno nuevo, `Reset` lo devuelve todo a 25:00. Reproduce un sonido de tres notas con la Web Audio API cuando termina una sesión y actualiza el título de la pestaña del navegador en tiempo real, un detalle que nadie pidió pero que es genuinamente útil si haces Pomodoro en una pestaña en segundo plano.
 
 Lo que no hizo: tocar nada fuera de los seis puntos de la lista. Sin barra de progreso, sin atajos de teclado, sin atributos de accesibilidad más allá de lo que un `<button>` simple ya da de regalo.
@@ -45,6 +47,8 @@ Lo que no hizo: tocar nada fuera de los seis puntos de la lista. Sin barra de pr
 ## Lo que construyó DeepSeek
 
 <iframe src="/demos/pomodoro-deepseek.html" title="Temporizador Pomodoro de DeepSeek, en vivo e interactivo" loading="lazy" style="width:100%;max-width:100%;height:560px;border:1px solid var(--line);border-radius:12px;background:#f4f5f7;"></iframe>
+
+[Abrir el temporizador de DeepSeek en su propia página](/demos/pomodoro-deepseek.html).
 
 DeepSeek respondió a los mismos seis puntos, y siguió. La cuenta regresiva no es un decremento ingenuo: recalcula el tiempo restante a partir de `Date.now()` comparado con una hora de término almacenada, cada 100 ms, lo que significa que no sufre retraso aunque la pestaña quede limitada en segundo plano, una clase de bug real del enfoque "solo hacer `timeLeft--` cada segundo" que usó ChatGPT. También trajo una barra de progreso, un cambio de color de rojo (trabajo) a verde (descanso), botones `Start`/`Pause` que se deshabilitan correctamente según el estado, regiones `aria-live` para lectores de pantalla, un respaldo para `prefers-reduced-motion`, vibración en el móvil al final de la sesión y atajos de teclado (Espacio para iniciar/pausar, R para reiniciar) que ni siquiera estaban en el prompt.
 

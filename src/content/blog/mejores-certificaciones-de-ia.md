@@ -3,6 +3,7 @@ title: "Las mejores certificaciones de IA en 2026: precios, niveles y cuál eleg
 description: "Compara certificaciones de IA de Microsoft, AWS, Google, Databricks y NVIDIA por coste, idioma, nivel y requisitos de preparación."
 category: "Certificaciones"
 date: 2026-10-31T20:50:00-03:00
+updated: 2026-11-26T22:06:00-03:00
 translation: "melhores-certificacoes-de-ia"
 readingTime: "9 min"
 image: "./images/melhores-certificacoes-de-ia.webp"
@@ -34,7 +35,7 @@ Antes de elegir un curso o un simulacro, verifica el código y la fecha de la ve
 ## Certificaciones para quienes ya desarrollan soluciones
 
 - **Microsoft AI-103 (Azure AI Apps and Agents Developer Associate).** Cubre soluciones de IA generativa, agentes, visión computacional, análisis de textos y extracción de información con Python y Microsoft Foundry. El examen supervisado dura 120 minutos y el precio depende del país. [Microsoft Learn](https://learn.microsoft.com/en-us/credentials/certifications/azure-ai-apps-and-agents-developer-associate/)
-- **AWS Machine Learning Engineer Associate (MLA-C01).** La referencia era de US$ 150, 65 preguntas, 130 minutos y tres años de validez. AWS recomienda al menos un año de experiencia con SageMaker y servicios de machine learning. El español no aparecía en la lista consultada y había una versión actualizada en beta. [Guía del MLA-C01](/aws-machine-learning-engineer-associate-vale-la-pena/)
+- **AWS Machine Learning Engineer Associate.** El MLA-C01 cuesta US$ 150, tiene 65 preguntas y dura 130 minutos. AWS cerró esa versión en inglés el 28 de septiembre de 2026 y publica una beta en inglés de la versión MLA-C02 por US$ 75, con 85 preguntas y 170 minutos. [Guía de las dos versiones](/aws-machine-learning-engineer-associate-vale-la-pena/)
 - **Google Professional Machine Learning Engineer.** Cuesta US$ 200, dura dos horas, consta de 50 a 60 preguntas y vale dos años. Google recomienda tres años de experiencia en el sector, al menos uno en Google Cloud. En la consulta aparecían inglés y japonés, con opción de presentarse en línea o en un centro. [Google Cloud](https://cloud.google.com/learn/certification/machine-learning-engineer)
 - **Databricks Generative AI Engineer Associate.** Cuesta US$ 200 y tiene 45 preguntas puntuables en 90 minutos. Es válida durante dos años y se puede realizar en línea o en un centro. Databricks recomienda al menos seis meses de práctica. Encaja si trabajas con datos, RAG y aplicaciones generativas en esa plataforma. [Databricks](https://www.databricks.com/learn/certification/genai-engineer-associate)
 - **NVIDIA-Certified Associate: Generative AI LLMs (NCA-GENL).** Cuesta US$ 125 y vale dos años. La ficha consultada mostraba entre 50 y 60 preguntas, 60 minutos e inglés como idioma. Comprueba la modalidad de supervisión en la página oficial. [NVIDIA](https://www.nvidia.com/en-us/learn/certification/generative-ai-llm-associate/)
@@ -68,7 +69,7 @@ La [guía de certificaciones gratuitas o baratas](/certificaciones-de-ia-gratuit
 - **Si vienes de otra área**, elige Generative AI Leader para estrategia y negocio, o AI Practitioner para empezar en el ecosistema de AWS.
 - **Si estudias tecnología y ya manejas un poco de Python**, usa el AI-901 para combinar fundamentos y práctica.
 - **Si programas y quieres desarrollar aplicaciones de IA**, considera el AI-103 después de desplegar un proyecto propio.
-- **Si ya operas modelos en la nube**, elige el MLA-C01 o Google Professional ML Engineer según la plataforma que usas.
+- **Si ya operas modelos en la nube**, compara AWS Machine Learning Engineer Associate y Google Professional ML Engineer según la plataforma que usas. En AWS, verifica qué versión del examen puedes reservar.
 - **Si trabajas con datos en Databricks**, revisa si las tareas de la credencial GenAI Engineer Associate coinciden con tus proyectos.
 - **Si tu presupuesto es cero**, agota primero los cursos gratuitos y paga un examen cuando una vacante, un cliente o tu empresa valoren la credencial.
 

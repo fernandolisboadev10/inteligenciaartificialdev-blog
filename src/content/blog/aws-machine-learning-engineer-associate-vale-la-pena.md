@@ -1,8 +1,9 @@
 ---
 title: "AWS Machine Learning Engineer Associate: ¿vale la pena?"
-description: "Entiende qué evalúa el examen MLA-C01, cuánto puede costar y cómo prepararte en ocho semanas con un proyecto para tu portafolio."
+description: "Compara los exámenes MLA-C01 y MLA-C02 en beta, cuánto cuestan y cómo prepararte en ocho semanas con un proyecto para tu portafolio."
 category: "Certificaciones"
 date: 2026-11-09T18:48:00-03:00
+updated: 2026-11-26T22:06:00-03:00
 translation: "aws-machine-learning-engineer-associate"
 readingTime: "8 min"
 image: "./images/aws-machine-learning-engineer-associate.webp"
@@ -11,13 +12,13 @@ imageAlt: "Un profesional con sudadera negra sostiene un certificado ilustrativo
 
 **AWS Certified Machine Learning Engineer – Associate** tiene sentido si quieres preparar datos, entrenar, desplegar y supervisar modelos en la infraestructura de AWS. Si tu objetivo es familiarizarte con la IA generativa o mejorar tus prompts, [AWS AI Practitioner](/aws-ai-practitioner-aif-c01-vale-la-pena/) puede ser un primer paso más adecuado.
 
-El [comparativo de certificaciones de IA](/mejores-certificaciones-de-ia/) registró los datos de precio, duración e idiomas el 31 de octubre de 2026. Aquí puedes usarlos como referencia para decidir si te conviene invertir en el examen. Confirma la versión disponible y las condiciones en AWS antes de reservar.
+La página oficial de AWS muestra dos versiones. Si quieres rendir en inglés, el último día del MLA-C01 en ese idioma fue el 28 de septiembre de 2026. AWS presenta el MLA-C02 en inglés como beta. Confirma la versión disponible en tu cuenta antes de reservar.
 
 ## Qué evalúa en la práctica
 
 En producción tienes que saber de dónde vienen los datos, cómo volver a entrenar un modelo y qué hacer si empieza a comportarse de otro modo. El temario cubre ese trabajo con servicios de AWS, incluyendo decisiones sobre datos, despliegue, seguridad y operación. Si aún estás eligiendo un perfil, consulta las [profesiones de IA y sus distintas rutas](/profesiones-de-ia-en-latinoamerica-y-espana/).
 
-El nivel Associate presupone práctica. La recomendación de experiencia no convierte al AI Practitioner en un requisito previo. Usa el código del examen y su guía para comprobar que el material de preparación corresponde al MLA-C01. La certificación Machine Learning – Specialty tenía otro temario.
+El nivel Associate presupone práctica. La recomendación de experiencia no convierte al AI Practitioner en un requisito previo. Usa la guía oficial de la versión que vayas a rendir para comprobar que tu material de preparación coincide con el temario. La certificación Machine Learning – Specialty tenía otro temario.
 
 ## Para quién vale la pena
 
@@ -33,21 +34,19 @@ Si aparecen varias lagunas, empieza por ellas. La [ruta para convertirte en inge
 
 ## Precio, duración e idiomas
 
-Estos son los datos que recogió el comparativo el 31 de octubre de 2026.
+| Dato | MLA-C01 | MLA-C02 en beta |
+|---|---|---|
+| Precio publicado por AWS | US$ 150 | US$ 75, tarifa beta |
+| Preguntas | 65 | 85 |
+| Duración | 130 minutos | 170 minutos |
+| Validez de la certificación | 3 años | 3 años |
+| Idiomas publicados | Japonés, coreano y chino simplificado hasta la disponibilidad general del MLA-C02 | Inglés |
 
-| Dato | Referencia registrada |
-|---|---|
-| Precio | US$ 150 |
-| Preguntas | 65 |
-| Duración | 130 minutos |
-| Validez de la certificación | 3 años |
-| Idiomas | Inglés, japonés, coreano y chino simplificado |
-
-El español y el portugués no aparecían en esa lista. El comparativo también registró una versión actualizada en beta. Confirma en la página oficial el código, la versión del temario y los idiomas que aparecen al reservar. [AWS Machine Learning Engineer – Associate](https://aws.amazon.com/certification/certified-machine-learning-engineer-associate/)
+AWS indica que la versión actualizada incorpora más temas de IA generativa y de agentes, incluidos Amazon Bedrock y los modelos fundacionales. Consulta el temario y la disponibilidad general en la [página oficial de AWS](https://aws.amazon.com/certification/certified-machine-learning-engineer-associate/).
 
 Calcula también el coste de laboratorios, simulacros y un posible segundo intento. Antes de iniciar un laboratorio, verifica qué recursos pueden facturarse en tu cuenta y cómo eliminarlos cuando termines.
 
-## Qué estudiar para el MLA-C01
+## Qué estudiar para el examen
 
 ### Preparación de datos
 

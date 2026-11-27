@@ -1,5 +1,5 @@
 // @ts-check
-import { readFileSync, readdirSync } from 'node:fs';
+import { copyFileSync, readFileSync, readdirSync } from 'node:fs';
 import { defineConfig } from 'astro/config';
 import sitemap from '@astrojs/sitemap';
 import { unified } from '@astrojs/markdown-remark';
@@ -22,31 +22,44 @@ for (const file of readdirSync(blogDir)) {
   }
 }
 
+// Keep editorial links to published article paths aligned with their canonical URLs.
+function canonicalArticleLinks() {
+  function normalize(node) {
+    if (node.tagName === 'a') {
+      const href = node.properties.href;
+      if (typeof href === 'string' && /^\/[a-z0-9-]+$/.test(href) && dateBySlug.has(href.slice(1))) {
+        node.properties.href = href + '/';
+      }
+    }
+    node.children?.forEach(normalize);
+  }
+  return normalize;
+}
+
 // https://astro.build/config
 export default defineConfig({
   site: 'https://inteligenciaartificialdev.com',
+  trailingSlash: 'always',
   redirects: {
     // Blog migrado a español (2026-10-12): slugs en inglés -> equivalente en español
-    "/ai-900-ai-901-worth-it": "/ai-900-ai-901-vale-la-pena/",
-    "/chatgpt-study-commands": "/chatgpt-comandos-para-estudiar/",
-    "/chatgpt-detector-false-positives": "/chatgpt-detector-falsos-positivos/",
-    "/chatgpt-sol-terra-luna-models": "/chatgpt-modelos-sol-terra-luna/",
-    "/claude-code-hidden-features": "/claude-code-funciones-ocultas/",
-    "/deepseek-vs-chatgpt-pomodoro-timer": "/deepseek-vs-chatgpt-temporizador-pomodoro/",
-    "/ai-coding-tools-case-studies": "/estudios-de-caso-herramientas-ia-codigo/",
-    "/grok-api-pricing": "/grok-api-precio/",
-    "/vibe-coding-habits": "/vibe-coding-6-habitos-sin-desorden/",
-    "/ai-slop-pull-requests-open-source": "/slop-de-ia-pull-requests-open-source/",
+    "/ai-900-ai-901-worth-it": { status: 301, destination: "/ai-900-ai-901-vale-la-pena/" },
+    "/chatgpt-study-commands": { status: 301, destination: "/chatgpt-comandos-para-estudiar/" },
+    "/chatgpt-detector-false-positives": { status: 301, destination: "/chatgpt-detector-falsos-positivos/" },
+    "/chatgpt-sol-terra-luna-models": { status: 301, destination: "/chatgpt-modelos-sol-terra-luna/" },
+    "/claude-code-hidden-features": { status: 301, destination: "/claude-code-funciones-ocultas/" },
+    "/deepseek-vs-chatgpt-pomodoro-timer": { status: 301, destination: "/deepseek-vs-chatgpt-temporizador-pomodoro/" },
+    "/ai-coding-tools-case-studies": { status: 301, destination: "/estudios-de-caso-herramientas-ia-codigo/" },
+    "/grok-api-pricing": { status: 301, destination: "/grok-api-precio/" },
+    "/vibe-coding-habits": { status: 301, destination: "/vibe-coding-6-habitos-sin-desorden/" },
+    "/ai-slop-pull-requests-open-source": { status: 301, destination: "/slop-de-ia-pull-requests-open-source/" },
     // slug sin el año (2026-10-24)
-    "/herramientas-vibe-coding-crear-apps-ia-2026": "/herramientas-vibe-coding-crear-apps-ia/",
+    "/herramientas-vibe-coding-crear-apps-ia-2026": { status: 301, destination: "/herramientas-vibe-coding-crear-apps-ia/" },
     // consolidado en techonplay.com (canibalizacao)
-    "/gemini-student": "https://techonplay.com/google-ai-plus-for-students/",
+    "/gemini-student": { status: 301, destination: "https://techonplay.com/google-ai-plus-for-students/" },
   },
 
   integrations: [
     sitemap({
-      // Fora do sitemap: página noindex e a paginação (/page/N/), que repete a vitrine da home.
-      filter: (page) => !page.endsWith('/free-prompts/') && !/\/page\/\d+\/$/.test(page),
       serialize(item) {
         const slug = new URL(item.url).pathname.replace(/^\/|\/$/g, '');
         const date = dateBySlug.get(slug);
@@ -62,10 +75,19 @@ export default defineConfig({
         return item;
       },
     }),
+    {
+      name: 'sitemap-alias',
+      hooks: {
+        'astro:build:done': ({ dir }) => {
+          copyFileSync(new URL('sitemap-index.xml', dir), new URL('sitemap.xml', dir));
+        },
+      },
+    },
   ],
   markdown: {
     processor: unified({
       rehypePlugins: [
+        canonicalArticleLinks,
         [rehypeExternalLinks, { target: '_blank', rel: ['noopener', 'noreferrer'] }],
       ],
     }),

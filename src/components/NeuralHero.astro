@@ -200,7 +200,7 @@ const { title, subtitle } = Astro.props;
     const frame = (now: number) => {
       raf = 0;
       if (!running) return;
-      if (small && now - lastDraw < 30) {
+      if (now - lastDraw < 30) {
         raf = requestAnimationFrame(frame);
         return;
       }

@@ -1,0 +1,79 @@
+AI DEV — URLs para a Inspeção de URL
+
+Use “Testar URL publicada” no Search Console depois do deploy.
+
+Comece por estas URLs
+https://inteligenciaartificialdev.com/
+https://inteligenciaartificialdev.com/blog/
+https://inteligenciaartificialdev.com/blog/herramientas-de-ia/
+https://inteligenciaartificialdev.com/blog/certificaciones/
+https://inteligenciaartificialdev.com/page/2/
+https://inteligenciaartificialdev.com/3-ias-gratis-para-programar/
+https://inteligenciaartificialdev.com/cursos-gratis-de-ia-con-certificado/
+https://inteligenciaartificialdev.com/free-prompts/
+https://inteligenciaartificialdev.com/about/
+
+Demais URLs do sitemap
+https://inteligenciaartificialdev.com/advertise/
+https://inteligenciaartificialdev.com/ai-900-ai-901-vale-la-pena/
+https://inteligenciaartificialdev.com/aws-ai-practitioner-aif-c01-vale-la-pena/
+https://inteligenciaartificialdev.com/aws-machine-learning-engineer-associate-vale-la-pena/
+https://inteligenciaartificialdev.com/blog/carrera/
+https://inteligenciaartificialdev.com/blog/chatbots/
+https://inteligenciaartificialdev.com/blog/estudios-de-caso/
+https://inteligenciaartificialdev.com/blog/prompts/
+https://inteligenciaartificialdev.com/blog/tutoriales/
+https://inteligenciaartificialdev.com/certificaciones-de-ia-gratuitas/
+https://inteligenciaartificialdev.com/chatgpt-claude-google-que-suscripcion-elegir/
+https://inteligenciaartificialdev.com/chatgpt-comandos-para-estudiar/
+https://inteligenciaartificialdev.com/chatgpt-comandos-para-programadores/
+https://inteligenciaartificialdev.com/chatgpt-comandos-productividad/
+https://inteligenciaartificialdev.com/chatgpt-detector-falsos-positivos/
+https://inteligenciaartificialdev.com/chatgpt-modelos-sol-terra-luna/
+https://inteligenciaartificialdev.com/claude-code-funciones-ocultas/
+https://inteligenciaartificialdev.com/claude-code-mods/
+https://inteligenciaartificialdev.com/claude-code-review-vale-el-precio/
+https://inteligenciaartificialdev.com/claude-code-vs-antigravity-vs-copilot/
+https://inteligenciaartificialdev.com/claude-fable-5-1/
+https://inteligenciaartificialdev.com/como-ser-ingeniero-de-ia-2026/
+https://inteligenciaartificialdev.com/contact/
+https://inteligenciaartificialdev.com/cookie-policy/
+https://inteligenciaartificialdev.com/deepseek-v4-1-actualizacion/
+https://inteligenciaartificialdev.com/deepseek-vs-chatgpt-temporizador-pomodoro/
+https://inteligenciaartificialdev.com/empleos-de-especialista-en-ia-en-brasil/
+https://inteligenciaartificialdev.com/estudios-de-caso-herramientas-ia-codigo/
+https://inteligenciaartificialdev.com/google-antigravity/
+https://inteligenciaartificialdev.com/google-generative-ai-leader-vale-la-pena/
+https://inteligenciaartificialdev.com/gpt-6-astra/
+https://inteligenciaartificialdev.com/grok-api-precio/
+https://inteligenciaartificialdev.com/herramientas-vibe-coding-crear-apps-ia/
+https://inteligenciaartificialdev.com/hugging-face-hackeado-sandbox-agentes-ia/
+https://inteligenciaartificialdev.com/inyeccion-de-prompt-que-es/
+https://inteligenciaartificialdev.com/mcp-seguridad-agentes-de-codigo/
+https://inteligenciaartificialdev.com/mejores-certificaciones-de-ia/
+https://inteligenciaartificialdev.com/mismo-prompt-landing-page-ia/
+https://inteligenciaartificialdev.com/newsletter/
+https://inteligenciaartificialdev.com/openai-devday-2026/
+https://inteligenciaartificialdev.com/page/3/
+https://inteligenciaartificialdev.com/page/4/
+https://inteligenciaartificialdev.com/privacy-policy/
+https://inteligenciaartificialdev.com/profesiones-de-ia-en-latinoamerica-y-espana/
+https://inteligenciaartificialdev.com/prompt-engineering-para-devs/
+https://inteligenciaartificialdev.com/salarios-de-ia-en-latinoamerica-y-espana/
+https://inteligenciaartificialdev.com/slop-de-ia-pull-requests-open-source/
+https://inteligenciaartificialdev.com/terms-of-use/
+https://inteligenciaartificialdev.com/vibe-coding-6-habitos-sin-desorden/
+https://inteligenciaartificialdev.com/vibe-coding-donde-alojar-tu-app/
+https://inteligenciaartificialdev.com/vulnerabilidad-php-fallo-ia-php2shell/
+
+Demonstrações vinculadas pelo artigo do Pomodoro
+https://inteligenciaartificialdev.com/demos/pomodoro-chatgpt.html
+https://inteligenciaartificialdev.com/demos/pomodoro-deepseek.html
+
+Validação HTTP
+https://inteligenciaartificialdev.com/sitemap.xml — 200, índice XML para envio no Search Console
+https://inteligenciaartificialdev.com/robots.txt — 200, Allow: /
+https://inteligenciaartificialdev.com/seo-audit-404-7a3/ — 404
+https://inteligenciaartificialdev.com/grok-api-pricing/ — 301 após ativar as regras HTTP
+https://inteligenciaartificialdev.com/grok-api-precio/ — 200, destino do 301
+https://inteligenciaartificialdev.com/blog/?category=Chatbots — 301 após configurar regra de consulta para /blog/chatbots/

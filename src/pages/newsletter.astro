@@ -3,21 +3,22 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import NewsletterForm from '../components/NewsletterForm.astro';
 
 const items = [
-  'Un prompt nuevo y probado cada semana',
+  'Prompts para tareas de desarrollo',
   'Comparativas sin rodeos de herramientas de IA para desarrolladores',
   'Aviso anticipado de nuevas guías y novedades del sitio',
 ];
 ---
-<BaseLayout title="Boletín" description="Prompts y noticias de IA para desarrolladores, cada semana en tu correo.">
+<BaseLayout title="Boletín" description="Prompts y noticias de IA para desarrolladores, en tu correo.">
   <section class="container newsletter-page">
-    <h1>Un prompt nuevo, cada semana.</h1>
-    <p class="sub">Directo a tu correo. Sin spam, sin relleno.</p>
+    <h1>Boletín de AI DEV</h1>
+    <p class="sub">Prompts y noticias de IA para desarrolladores.</p>
 
     <ul class="items">
       {items.map((item) => <li>{item}</li>)}
     </ul>
 
     <NewsletterForm />
+    <p><a href="/free-prompts/">Ver una muestra de prompts gratis</a></p>
   </section>
 </BaseLayout>
 

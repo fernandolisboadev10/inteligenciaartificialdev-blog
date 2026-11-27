@@ -56,9 +56,7 @@ deste projeto — só o domínio raiz aponta pro GitHub Pages.
 
 ## Pendências antes de ir pro ar
 
-- **Newsletter form** (`src/components/NewsletterForm.astro`): o `action` aponta
-  pra um endpoint fictício. Troque pelo endpoint real do seu serviço de e-mail
-  (ConvertKit, Mailchimp, Beehiiv, etc.)
+- **Newsletter**: defina a variável de repositório `PUBLIC_NEWSLETTER_ACTION` no GitHub Actions com a URL HTTPS de inscrição do provedor. O formulário envia `POST` com o campo `email`. Sem a variável, o site informa que as inscrições estão indisponíveis.
 - **Contact form** (`src/pages/contact.astro`): mesma coisa, aponta pra um
   Formspree fictício — troque pelo ID real ou pelo serviço que preferir.
 - **Favicon**: `public/favicon.svg` ainda é o placeholder padrão do Astro.

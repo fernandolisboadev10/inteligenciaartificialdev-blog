@@ -3,6 +3,7 @@ title: "AWS AI Practitioner (AIF-C01): ¿vale la pena?"
 description: "Qué cubre el examen AWS AI Practitioner, cuánto cuesta, en qué idiomas se ofrece y cómo empezar a prepararte gratis."
 category: "Certificaciones"
 date: 2026-11-03T14:27:00-03:00
+updated: 2026-11-26T22:06:00-03:00
 translation: "aws-ai-practitioner-aif-c01"
 readingTime: "7 min"
 image: "./images/aws-ai-practitioner-aif-c01.webp"
@@ -24,7 +25,7 @@ Este es el cuarto artículo de nuestra serie. Puedes comparar credenciales en la
 | Preguntas | 65 en total. Puntúan 50 y las otras 15 no se identifican en el examen |
 | Nota mínima | 700 en una escala de 100 a 1.000 |
 | Validez | 3 años |
-| Idiomas | Consulta la lista de AWS al reservar. La edición original verificó portugués de Brasil |
+| Idiomas | AWS lista español de Latinoamérica, español de España y portugués de Brasil, entre otros. Confirma la disponibilidad al reservar. |
 | Modalidad | Centro Pearson VUE o en línea con supervisión remota |
 
 La edición brasileña calculó unos R$ 550 al cambio de referencia de R$ 5,50 por dólar. El importe final depende de la moneda de cobro, el cambio y los impuestos de tu país. AWS indica que revisa los precios al menos una vez al año.

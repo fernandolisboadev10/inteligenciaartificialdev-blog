@@ -1,10 +1,23 @@
 // Textos, idioma e links do blog. Os componentes de layout leem tudo daqui,
 // então o mesmo conjunto de componentes serve aos blogs ES e PT-BR.
+export const categorySlugs = {
+  Chatbots: 'chatbots',
+  Prompts: 'prompts',
+  'Herramientas de IA': 'herramientas-de-ia',
+  Tutoriales: 'tutoriales',
+  'Estudios de caso': 'estudios-de-caso',
+  Carrera: 'carrera',
+  Certificaciones: 'certificaciones',
+} as const;
+
+export type Category = keyof typeof categorySlugs;
+
 export const site = {
   lang: 'es',
   locale: 'es-ES',
   name: 'AI DEV',
-  categories: ['Chatbots', 'Prompts', 'Herramientas de IA', 'Tutoriales', 'Estudios de caso', 'Carrera', 'Certificaciones'],
+  categories: Object.keys(categorySlugs) as Category[],
+  categoryHref: (category: Category) => '/blog/' + categorySlugs[category] + '/',
   // Artigos por página e quantos entram no mosaico da home (página 1).
   perPage: 9,
   featuredCount: 6,

@@ -8,11 +8,11 @@ const nav = [
   { label: t.home, href: '/' },
   ...site.categories.map((c) => ({
     label: c,
-    href: `/blog?category=${encodeURIComponent(c)}`,
+    href: site.categoryHref(c),
   })),
 ];
 
-const currentHref = Astro.url.pathname + Astro.url.search;
+const currentHref = Astro.url.pathname;
 ---
 <header class="site-header">
   <div class="container bar">
@@ -31,7 +31,7 @@ const currentHref = Astro.url.pathname + Astro.url.search;
     </nav>
     <div class="right-controls">
       <div class="search-wrap">
-        <form class="search-form" action="/blog" method="get" id="search-form">
+        <form class="search-form" action="/blog/" method="get" id="search-form">
           <input type="search" name="q" placeholder={t.searchPlaceholder} aria-label={t.searchLabel} />
         </form>
         <button type="button" class="ib search-toggle" id="search-toggle" aria-label={t.searchToggle} aria-expanded="false">

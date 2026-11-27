@@ -2,20 +2,27 @@
 import { getCollection } from 'astro:content';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import PostCard from '../../components/PostCard.astro';
-import { site } from '../../data/site';
+import { site, type Category } from '../../data/site';
 
-const posts = (await getCollection('blog', ({ data }) => !data.draft)).sort(
+interface Props {
+  category?: Category;
+}
+
+const { category } = Astro.props;
+const posts = (await getCollection('blog', ({ data }) => !data.draft && (!category || data.category === category))).sort(
   (a, b) => b.data.date.valueOf() - a.data.date.valueOf()
 );
 const { t } = site;
+const title = category ?? t.blog;
+const description = category ? 'Artículos de AI DEV sobre ' + category.toLowerCase() + ' para desarrolladores.' : t.blogDesc;
 ---
-<BaseLayout title={t.blog} description={t.blogDesc}>
+<BaseLayout title={title} description={description}>
   <header class="page-hero grid-bg">
     <div class="container hero-in">
       <div class="hero-text">
-        <p class="crumb"><a href="/">{t.home}</a><span>/</span><span class="here">{t.blog}</span></p>
-        <h1>{t.blog}</h1>
-        <p class="lede">{t.blogDesc}</p>
+        <p class="crumb"><a href="/">{t.home}</a><span>/</span>{category && <><a href="/blog/">{t.blog}</a><span>/</span></>}<span class="here">{title}</span></p>
+        <h1>{title}</h1>
+        <p class="lede">{description}</p>
       </div>
       <p class="count"><b id="count">{posts.length}</b>{t.articles}</p>
     </div>
@@ -34,9 +41,9 @@ const { t } = site;
         />
       </div>
       <div class="filters" id="filters">
-        <button class="filter active" data-category="all">{t.all}</button>
+        <a href="/blog/" class:list={['filter', { active: !category }]} aria-current={!category ? 'page' : undefined}>{t.all}</a>
         {site.categories.map((c) => (
-          <button class="filter" data-category={c}>{c}</button>
+          <a href={site.categoryHref(c)} class:list={['filter', { active: c === category }]} aria-current={c === category ? 'page' : undefined}>{c}</a>
         ))}
       </div>
     </div>
@@ -45,7 +52,6 @@ const { t } = site;
       {posts.map((post, i) => (
         <div
           class="post-item"
-          data-category={post.data.category}
           data-search={`${post.data.title} ${post.data.description}`.toLowerCase()}
         >
           <PostCard
@@ -57,7 +63,7 @@ const { t } = site;
             readingTime={post.data.readingTime}
             image={post.data.image}
             imageAlt={post.data.imageAlt}
-            priority={i < 3}
+            priority={i === 0}
           />
         </div>
       ))}
@@ -180,6 +186,7 @@ const { t } = site;
   }
 
   .filter {
+    text-decoration: none;
     font-family: var(--font-mono);
     font-size: 0.7rem;
     letter-spacing: 0.08em;
@@ -240,44 +247,38 @@ const { t } = site;
 </style>
 
 <script>
-  const filters = document.querySelectorAll<HTMLButtonElement>('.filter');
+  import { site, type Category } from '../../data/site';
+
+  const params = new URLSearchParams(window.location.search);
+  const initialCategory = params.get('category') as Category | null;
+  const initialQuery = params.get('q');
+
+  if (['/blog', '/blog/'].includes(window.location.pathname) && initialCategory && site.categories.includes(initialCategory)) {
+    const target = new URL(site.categoryHref(initialCategory), window.location.origin);
+    params.delete('category');
+    target.search = params.toString();
+    window.location.replace(target);
+  }
+
   const items = document.querySelectorAll<HTMLElement>('.post-item');
   const searchInput = document.querySelector<HTMLInputElement>('#search-input');
   const noResults = document.querySelector<HTMLElement>('#no-results');
   const countEl = document.querySelector<HTMLElement>('#count');
 
-  let activeCategory = 'all';
-
-  function applyFilters() {
+  function filterResults() {
     const query = (searchInput?.value ?? '').trim().toLowerCase();
     let visibleCount = 0;
-
-    items.forEach((item) => {
-      const matchesCategory = activeCategory === 'all' || item.dataset.category === activeCategory;
-      const matchesQuery = !query || (item.dataset.search ?? '').includes(query);
-      const visible = matchesCategory && matchesQuery;
-      item.style.display = visible ? '' : 'none';
-      if (visible) visibleCount += 1;
-    });
-
+    for (const item of items) {
+      item.hidden = !(item.dataset.search ?? '').includes(query);
+      if (!item.hidden) visibleCount += 1;
+    }
     if (noResults) noResults.hidden = visibleCount > 0;
     if (countEl) countEl.textContent = String(visibleCount);
-    filters.forEach((f) => f.classList.toggle('active', f.dataset.category === activeCategory));
   }
 
-  filters.forEach((btn) => {
-    btn.addEventListener('click', () => {
-      activeCategory = btn.dataset.category ?? 'all';
-      applyFilters();
-    });
-  });
-
-  searchInput?.addEventListener('input', applyFilters);
-
-  const params = new URLSearchParams(window.location.search);
-  const initialCategory = params.get('category');
-  const initialQuery = params.get('q');
-  if (initialCategory) activeCategory = initialCategory;
-  if (initialQuery && searchInput) searchInput.value = initialQuery;
-  applyFilters();
+  searchInput?.addEventListener('input', filterResults);
+  if (initialQuery && searchInput) {
+    searchInput.value = initialQuery;
+    filterResults();
+  }
 </script>

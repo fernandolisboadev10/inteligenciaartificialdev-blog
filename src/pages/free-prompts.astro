@@ -1,6 +1,5 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
-import NewsletterForm from '../components/NewsletterForm.astro';
 
 const samplePrompts = [
   {
@@ -21,15 +20,10 @@ const samplePrompts = [
   },
 ];
 ---
-<BaseLayout title="Prompts gratis" description="Una muestra gratuita de prompts de IA probados para desarrolladores." noindex>
+<BaseLayout title="Prompts gratis" description="Una muestra gratuita de prompts de IA para desarrolladores.">
   <section class="container intro">
     <h1>Prompts gratis para desarrolladores</h1>
-    <p>
-      Una muestra de 4 prompts de nuestra biblioteca. Deja tu correo para
-      recibir los otros 16 directamente en tu bandeja de entrada y enterarte
-      cuando salgan prompts nuevos.
-    </p>
-    <NewsletterForm />
+    <p>Cuatro prompts para explicar errores, revisar funciones, escribir pruebas y documentar una API.</p>
   </section>
 
   <section class="container prompts">
@@ -39,14 +33,6 @@ const samplePrompts = [
         <pre><code>{p.prompt}</code></pre>
       </div>
     ))}
-  </section>
-
-  <section class="container locked">
-    <p class="locked-label">+ 16 prompts (requiere correo)</p>
-    <p class="locked-copy">
-      Depuración avanzada, refactorización segura, generación de pruebas de
-      integración, prompts para revisar PR y más.
-    </p>
   </section>
 </BaseLayout>
 
@@ -89,25 +75,4 @@ const samplePrompts = [
     color: var(--ink);
   }
 
-  .locked {
-    margin-block: 40px 80px;
-    padding: 32px;
-    border: 1px dashed var(--line);
-    border-radius: 8px;
-    text-align: center;
-  }
-
-  .locked-label {
-    font-family: var(--font-mono);
-    color: var(--ink-strong);
-    font-weight: 500;
-    margin: 0 0 8px;
-  }
-
-  .locked-copy {
-    color: var(--ink-soft);
-    margin: 0;
-    max-width: 48ch;
-    margin-inline: auto;
-  }
 </style>

@@ -1,0 +1,14 @@
+---
+import { categorySlugs, site } from '../../data/site';
+import Blog from './index.astro';
+
+export function getStaticPaths() {
+  return site.categories.map((category) => ({
+    params: { category: categorySlugs[category] },
+    props: { category },
+  }));
+}
+
+const { category } = Astro.props;
+---
+<Blog category={category} />

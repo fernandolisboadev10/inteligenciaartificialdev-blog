@@ -23,7 +23,10 @@ const blog = defineCollection({
       readingTime: z.string().optional(),
       draft: z.boolean().optional().default(false),
       image: image().optional(),
-      imageAlt: z.string().optional(),
+      imageAlt: z.string().trim().min(1).optional(),
+    }).refine(({ image, imageAlt }) => !image || !!imageAlt, {
+      path: ['imageAlt'],
+      message: 'Escribe un texto alternativo para la imagen de portada.',
     }),
 });
 

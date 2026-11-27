@@ -36,8 +36,19 @@ const { t } = site;
     heads.forEach((h, i) => {
       if (!h.id) h.id = `s${i + 1}`;
     });
-    nav.innerHTML = heads.map((h) => `<a href="#${h.id}" data-id="${h.id}">${h.textContent}</a>`).join('');
-    const links = Array.from(nav.querySelectorAll<HTMLAnchorElement>('a'));
+    const links = heads.map((heading) => {
+      const button = document.createElement('button');
+      button.type = 'button';
+      button.textContent = heading.textContent;
+      button.dataset.id = heading.id;
+      button.addEventListener('click', () => {
+        heading.tabIndex = -1;
+        heading.focus({ preventScroll: true });
+        heading.scrollIntoView();
+      });
+      return button;
+    });
+    nav.replaceChildren(...links);
     const io = new IntersectionObserver(
       (entries) => {
         const v = entries.filter((e) => e.isIntersecting).sort((a, b) => a.boundingClientRect.top - b.boundingClientRect.top)[0];
@@ -120,7 +131,11 @@ const { t } = site;
     border-left: 1px solid var(--line);
   }
 
-  .toc :global(a) {
+  .toc :global(button) {
+    border: 0;
+    background: none;
+    text-align: left;
+    cursor: pointer;
     margin-left: -1px;
     padding: 6px 0 6px 14px;
     border-left: 2px solid transparent;
@@ -131,13 +146,17 @@ const { t } = site;
     transition: color 0.15s ease, border-color 0.15s ease;
   }
 
-  .toc :global(a:hover) {
+  .toc :global(button:hover) {
     color: var(--ink-strong);
   }
 
-  .toc :global(a.on) {
+  .toc :global(button.on) {
     color: var(--ink-strong);
     border-left-color: var(--violet);
+  }
+
+  .prose :global(h2) {
+    scroll-margin-top: 88px;
   }
 
   .prose :global(> h2:first-child) {

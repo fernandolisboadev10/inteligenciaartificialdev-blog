@@ -5,10 +5,10 @@ import { site } from '../data/site';
 const { t } = site;
 ---
 <aside class="author-bio">
-  <img src="/images/fernando-lisboa.png" alt="Fernando Lisboa" class="author-photo" width="88" height="88" loading="lazy" />
+  <img src="/images/fernando-lisboa.png" alt="Retrato de Fernando Lisboa" class="author-photo" width="88" height="88" loading="lazy" />
   <div class="author-body">
     <p class="eyebrow">{t.writtenBy}</p>
-    <p class="author-name">Fernando Lisboa</p>
+    <p class="author-name"><a href="/about/">Fernando Lisboa</a></p>
     <p class="author-text">{t.authorBio}</p>
     <ul class="author-social" aria-label={t.authorSocial}>
       {socials.map((s) => (
@@ -54,6 +54,10 @@ const { t } = site;
     font-weight: 600;
     letter-spacing: -0.025em;
     color: var(--ink-strong);
+  }
+
+  .author-name a {
+    color: inherit;
   }
 
   .author-text {

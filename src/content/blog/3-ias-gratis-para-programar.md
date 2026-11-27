@@ -3,6 +3,7 @@ title: "3 herramientas de IA gratis para programar y cuándo usar cada una"
 description: "Prueba ChatGPT, GitHub Copilot y Gemini Canvas con un ejercicio de JavaScript. Descubre cuál te conviene para depurar, autocompletar o crear un prototipo."
 category: "Herramientas de IA"
 date: 2026-11-24T14:58:00-03:00
+updated: 2026-11-26T22:06:00-03:00
 translation: "3-ias-gratis-para-programar"
 readingTime: "4 min"
 image: "./images/ias-gratis-programar-capa.webp"
@@ -43,7 +44,7 @@ function minutosValidos(valor) {
 
 Lee la sugerencia antes de aceptarla. Si usa `parseInt`, un valor como `2.5` podría convertirse en `2` y pasar por error. Usa esa entrada para verificar que la función compruebe el número completo y luego pruebe si está dentro del intervalo. También puedes añadir `1e1` si el campo solo debe aceptar dígitos.
 
-**Qué ofrece el plan gratis.** Copilot Free incluye hasta **2.000 autocompletados de código al mes**. El chat y otras funciones de IA tienen una asignación de créditos. [Planes de GitHub Copilot](https://docs.github.com/en/copilot/get-started/plans).
+**Qué ofrece el plan gratis.** Copilot Free incluye hasta **2.000 autocompletados de código al mes**. El chat y otras funciones de IA tienen una asignación de créditos. [Planes de GitHub Copilot](https://github.com/features/copilot/plans).
 
 ## 3. Gemini Canvas para ver cómo responde la pantalla
 

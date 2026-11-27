@@ -37,7 +37,7 @@ const counts = site.categories.map((c) => ({
     <div class="sec-h"><h2><span>01</span>{site.t.byCategory}</h2></div>
     <div class="cats">
       {counts.map((c, i) => (
-        <a href={`/blog?category=${encodeURIComponent(c.name)}`} class="cat">
+        <a href={site.categoryHref(c.name)} class="cat">
           <span class="idx">{String(i + 1).padStart(2, '0')}</span>
           <strong>{c.name}</strong>
           <span class="n">{c.n} {site.t.articles}</span>
@@ -51,7 +51,7 @@ const counts = site.categories.map((c) => ({
   <section class="container recent">
     <div class="sec-h">
       <h2><span>{page === 1 ? '02' : '//'}</span>{site.t.recent}</h2>
-      <a href="/blog">{site.t.viewAll}</a>
+      <a href="/blog/">{site.t.viewAll}</a>
     </div>
     <div class="grid">
       {rest.map((post, i) => (

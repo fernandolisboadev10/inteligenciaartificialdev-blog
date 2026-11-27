@@ -2,21 +2,17 @@
 import NewsletterForm from './NewsletterForm.astro';
 import Brand from './Brand.astro';
 
+import { site } from '../data/site';
+
 const categories = [
-  { label: 'Inicio', href: '/' },
-  { label: 'Chatbots', href: '/blog?category=Chatbots' },
-  { label: 'Prompts', href: '/blog?category=Prompts' },
-  { label: 'Herramientas de IA', href: '/blog?category=Herramientas+de+IA' },
-  { label: 'Tutoriales', href: '/blog?category=Tutoriales' },
-  { label: 'Estudios de caso', href: '/blog?category=Estudios+de+caso' },
-  { label: 'Carrera', href: '/blog?category=Carrera' },
-  { label: 'Certificaciones', href: '/blog?category=Certificaciones' },
+  { label: site.t.home, href: '/' },
+  ...site.categories.map((category) => ({ label: category, href: site.categoryHref(category) })),
 ];
 
 const quickLinks = [
-  { label: 'Sobre nosotros', href: '/about' },
-  { label: 'Contacto', href: '/contact' },
-  { label: 'Publicidad', href: '/advertise' },
+  { label: 'Sobre nosotros', href: '/about/' },
+  { label: 'Contacto', href: '/contact/' },
+  { label: 'Publicidad', href: '/advertise/' },
   { label: 'Boletín', href: '/newsletter/' },
 ];
 ---
@@ -51,7 +47,7 @@ const quickLinks = [
 
     <div>
       <p class="col-title">Boletín</p>
-      <p class="newsletter-copy">Suscríbete a nuestro boletín para recibir novedades, noticias y prompts gratis.</p>
+      <p class="newsletter-copy">Novedades, noticias y prompts de AI DEV.</p>
       <NewsletterForm compact />
     </div>
   </div>
@@ -62,7 +58,7 @@ const quickLinks = [
       <div class="legal-links">
         <a href="/privacy-policy/">Política de privacidad</a>
         <a href="/terms-of-use/">Términos de uso</a>
-        <a href="#" data-open-cookie-settings>Configuración de cookies</a>
+        <button type="button" data-open-cookie-settings hidden>Configuración de cookies</button>
         <a href="/cookie-policy/">Política de cookies</a>
       </div>
     </div>
@@ -169,7 +165,15 @@ const quickLinks = [
     gap: 8px 24px;
   }
 
-  .legal-links a {
+  .legal-links button {
+    background: none;
+    border: 0;
+    padding: 0;
+    cursor: pointer;
+  }
+
+  .legal-links a,
+  .legal-links button {
     text-decoration: none;
     font-family: var(--font-mono);
     font-size: 0.72rem;
@@ -177,7 +181,8 @@ const quickLinks = [
     color: rgba(255, 255, 255, 0.7);
   }
 
-  .legal-links a:hover {
+  .legal-links a:hover,
+  .legal-links button:hover {
     color: #ffffff;
   }
 

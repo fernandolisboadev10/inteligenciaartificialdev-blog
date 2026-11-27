@@ -3,6 +3,7 @@ title: "Google Generative AI Leader: ¿vale la pena?"
 description: "Qué evalúa Google Cloud en Generative AI Leader, cuánto cuesta, cómo estudiar y para quién tiene sentido la certificación."
 category: "Certificaciones"
 date: 2026-11-05T09:18:00-03:00
+updated: 2026-11-26T22:06:00-03:00
 translation: "google-generative-ai-leader"
 readingTime: "7 min"
 image: "./images/google-generative-ai-leader.webp"
@@ -11,7 +12,7 @@ imageAlt: "Un hombre con gafas sostiene un certificado ilustrativo junto al logo
 
 **Generative AI Leader vale la pena si decides, vendes o gestionas proyectos de IA y te interesa el ecosistema de Google Cloud.** Google la dirige a personas con o sin experiencia técnica. Evalúa la capacidad de reconocer casos de uso, explicar las limitaciones de un modelo y llevar una solución al negocio. Si tu día a día consiste en programar o entrenar modelos, el temario será introductorio.
 
-Este es el quinto artículo de la serie. Consulta el [comparativo de certificaciones de IA](/mejores-certificaciones-de-ia/) y las [opciones gratuitas o económicas](/certificaciones-de-ia-gratuitas/). También puedes comparar con [AWS AI Practitioner](/aws-ai-practitioner-aif-c01-vale-la-pena/) y el [AI-901 de Microsoft](/ai-900-ai-901-vale-la-pena/). La ficha corresponde a lo que publicó Google Cloud el 5 de noviembre de 2026.
+Este es el quinto artículo de la serie. Consulta el [comparativo de certificaciones de IA](/mejores-certificaciones-de-ia/) y las [opciones gratuitas o económicas](/certificaciones-de-ia-gratuitas/). También puedes comparar con [AWS AI Practitioner](/aws-ai-practitioner-aif-c01-vale-la-pena/) y el [AI-901 de Microsoft](/ai-900-ai-901-vale-la-pena/). Los datos del examen y la renovación proceden de la ficha oficial de Google Cloud.
 
 ## Ficha del examen
 
@@ -24,12 +25,12 @@ Este es el quinto artículo de la serie. Consulta el [comparativo de certificaci
 | Nota mínima | No indicada en la página ni en la guía consultada |
 | Validez | 3 años |
 | Requisitos previos | Ninguno |
-| Idiomas | Inglés, japonés y español en la página en inglés. La página brasileña también listaba portugués |
+| Idiomas | Inglés, japonés, español y portugués, según la ficha en inglés de Google Cloud |
 | Modalidad | En línea con supervisión o en un centro de pruebas mediante Pearson VUE |
 
 La edición brasileña calculó unos R$ 545 con un tipo de cambio de R$ 5,50 por dólar. Comprueba el total y el idioma al reservar. Google indicaba que las preguntas de ejemplo estaban disponibles únicamente en inglés.
 
-Google prevé una prueba de renovación. Según la ayuda oficial, para las credenciales de nivel fundamental y asociado la ventana de renovación se abre 180 días antes del vencimiento. En la consulta original no se confirmó el plazo para volver a presentarse a este examen ni se encontró un aviso de retiro. [Políticas de certificación de Google Cloud](https://support.google.com/cloud-certification/answer/9907853)
+Google también detalla una vía de renovación en Google Skills mediante cursos o insignias de habilidad designados. Para que cuenten, se deben completar durante el último año de vigencia de la certificación. Consulta en tu cuenta qué opciones de renovación tienes. [Ficha oficial de Generative AI Leader](https://cloud.google.com/learn/certification/generative-ai-leader/)
 
 ## Qué cubre el examen
 
