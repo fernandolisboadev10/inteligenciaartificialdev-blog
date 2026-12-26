@@ -3,7 +3,7 @@ title: "10 canales de YouTube para aprender inteligencia artificial con proyecto
 description: "Conoce 10 canales gratuitos de YouTube para estudiar inteligencia artificial, programación, agentes, automatización, Claude Code, prompts y SEO."
 category: "Carrera"
 date: 2026-12-19T20:10:00-03:00
-translation: "10-canais-youtube-inteligencia-artificial"
+translation: "canais-youtube-inteligencia-artificial"
 readingTime: "8 min"
 image: "./images/canales-youtube-inteligencia-artificial-capa.png"
 imageAlt: "Portátil mostrando una clase de inteligencia artificial, con elementos de Python, redes neuronales, agentes y automatización"
